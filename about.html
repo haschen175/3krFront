@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#2f80ed" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="icon" type="image/x-icon" href="icons/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="icons/apple-touch-icon.png"
+    />
+    <title>о нас</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <nav class="app__nav">
+          <a href="index.html">задачи</a>
+          <a href="about.html" aria-current="page">о нас</a>
+        </nav>
+        <h1>о приложении</h1>
+        <p class="app__hint">
+          TODO лист на основе App Shell и Service Worker
+        </p>
+        <div id="status" class="status">статус сети: онлайн</div>
+      </header>
+
+      <section class="list">
+        <h2>что умеет приложение</h2>
+        <ul class="list__items">
+          <li>список задач хранится в localStorage.</li>
+          <li>статика кэшируется при первом посещении.</li>
+          <li>страницы загружаются по стратегии Network First.</li>
+        </ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+

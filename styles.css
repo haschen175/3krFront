@@ -1,0 +1,182 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: #f4f6f9;
+  color: #1a1a1a;
+}
+
+.app {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.app__header h1 {
+  margin: 0 0 8px;
+}
+
+.app__hint {
+  margin: 0 0 12px;
+  color: #5b6777;
+}
+
+.app__nav {
+  display: flex;
+  gap: 12px;
+  margin: 12px 0 0;
+}
+
+.app__nav a {
+  text-decoration: none;
+  color: #2f80ed;
+  font-weight: 600;
+}
+
+.app__nav a[aria-current="page"] {
+  color: #1a1a1a;
+  cursor: default;
+}
+
+.status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #e5f6ea;
+  color: #2c7a3f;
+  font-size: 14px;
+}
+
+.status--offline {
+  background: #ffeaea;
+  color: #b42318;
+}
+
+.todo-form {
+  display: grid;
+  grid-template-columns: 1fr 200px auto;
+  gap: 12px;
+  margin: 20px 0 24px;
+}
+
+.todo-form input {
+  padding: 12px;
+  border: 1px solid #cfd6e0;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.todo-form input[type="datetime-local"] {
+  font-size: 14px;
+}
+
+.todo-form button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #2f80ed;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.todo-form button:hover {
+  background: #2366c9;
+}
+
+.todo-form input[type="datetime-local"] {
+  padding: 12px;
+  border: 1px solid #cfd6e0;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.list h2 {
+  margin: 0 0 12px;
+}
+
+.list__items {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.list__items li {
+  padding: 12px 14px;
+  border: 1px solid #e1e6ef;
+  border-radius: 8px;
+  background: #f9fbff;
+  margin-bottom: 10px;
+}
+
+.reminder {
+  margin-top: 6px;
+  color: #5b6777;
+  font-size: 13px;
+}
+
+.empty {
+  color: #778198;
+  font-style: italic;
+}
+
+.push {
+  margin-top: 24px;
+}
+
+.push__actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 8px 0 6px;
+}
+
+.push__status {
+  margin: 0;
+  color: #5b6777;
+}
+
+.secondary {
+  background: #e7eef8;
+  color: #2f80ed;
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  background: #1a1a1a;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 999px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.toast--show {
+  opacity: 0.95;
+}
+
+@media (max-width: 600px) {
+  .app {
+    margin: 20px;
+    padding: 18px;
+  }
+
+  .todo-form {
+    grid-template-columns: 1fr;
+  }
+}

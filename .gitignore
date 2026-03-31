@@ -1,0 +1,16 @@
+node_modules/
+dist/
+build/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+
+# certificates
+*.pem
+*.key
+
+# editor
+.vscode/
+.idea/

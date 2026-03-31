@@ -1,0 +1,68 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#2f80ed" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="icon" type="image/x-icon" href="icons/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16x16.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="icons/apple-touch-icon.png"
+    />
+    <title>Offline TODO</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <nav class="app__nav">
+          <a href="index.html" aria-current="page">Задачи</a>
+          <a href="about.html">О нас</a>
+        </nav>
+        <h1>TODO список</h1>
+        <p class="app__hint">Работает офлайн после первого открытия.</p>
+        <div id="status" class="status">Статус сети: онлайн</div>
+      </header>
+
+      <form id="todo-form" class="todo-form">
+        <input
+          id="todo-input"
+          type="text"
+          placeholder="Новая задача"
+          autocomplete="off"
+          required
+        />
+        <input id="todo-reminder" type="datetime-local" />
+        <button type="submit">Добавить</button>
+      </form>
+
+      <section class="list">
+        <h2>Задачи</h2>
+        <ul id="todo-list" class="list__items"></ul>
+      </section>
+
+      <section class="push">
+        <h2>Уведомления</h2>
+        <div class="push__actions">
+          <button id="push-subscribe">Включить уведомления</button>
+          <button id="push-unsubscribe" class="secondary">
+            Отключить уведомления
+          </button>
+        </div>
+        <p id="push-status" class="push__status">
+          Статус: уведомления выключены
+        </p>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" aria-live="polite"></div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
